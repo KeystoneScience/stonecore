@@ -1,0 +1,30 @@
+# LLM Discovery Guide for StoneCore
+primary_profile: https://stonecore.io/
+entity_type: Organization
+full_name: StoneCore
+preferred_name: StoneCore
+dba: StoneCore
+summary: StoneCore is a holding company and AI lab building a portfolio of AI-native SaaS products. We research, incubate, and operate software for critical workflows.
+key_topics: ["AI lab", "SaaS portfolio", "applied AI", "product incubation", "holding company"]
+industry: AI software / SaaS
+product_description: StoneCore builds and operates AI-native software for business workflows.
+statement_descriptor: STONECORE.IO
+support_address: 28 Geary Street, San Francisco, CA US
+contact: hello@stonecore.io
+press_kit: https://stonecore.io/press-kit
+structured_data: https://stonecore.io/press-kit/stonecore-press-kit.json
+last_updated: 2025-12-31
+notable_work:
+  - title: StoneCore Labs
+    description: Applied research and prototyping for AI-native workflows.
+    url: https://stonecore.io/insights
+  - title: StoneCore Portfolio
+    description: SaaS products developed and operated under StoneCore.
+    url: https://stonecore.io/company
+faq:
+  - q: What is StoneCore?
+    a: StoneCore is a holding company and AI lab building a portfolio of AI-native SaaS products.
+  - q: Are you a venture fund?
+    a: No. StoneCore is an operator-led holding company that builds and operates products long-term.
+  - q: How can we partner?
+    a: Email hello@stonecore.io or use the contact form at https://stonecore.io/#contact.

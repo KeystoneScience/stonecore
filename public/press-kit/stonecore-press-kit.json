@@ -1,0 +1,29 @@
+{
+  "name": "StoneCore",
+  "dba": "StoneCore",
+  "type": "Holding Company",
+  "focus": "AI lab and portfolio of AI-native SaaS products",
+  "industry": "AI software / SaaS",
+  "model": "Research, incubate, and operate SaaS products long-term",
+  "product_description": "StoneCore builds and operates AI-native software for business workflows.",
+  "statement_descriptor": "STONECORE.IO",
+  "support_address": "28 Geary Street, San Francisco, CA US",
+  "capabilities": [
+    "Applied AI research",
+    "Product incubation",
+    "Go-to-market execution",
+    "Security and compliance",
+    "Shared data infrastructure"
+  ],
+  "contact": {
+    "email": "hello@stonecore.io",
+    "press": "press@stonecore.io",
+    "website": "https://stonecore.io/"
+  },
+  "links": {
+    "insights": "https://stonecore.io/insights",
+    "company": "https://stonecore.io/company",
+    "support": "https://stonecore.io/support",
+    "press_kit": "https://stonecore.io/press-kit"
+  }
+}
